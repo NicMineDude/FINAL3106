@@ -1,9 +1,27 @@
-# FINAL3106
-Repository for COMP 3106 Final, Cluster-Informed Multi-Armed Bandits for Maximizing Click-Through Rate on Amazon PPC Advertisements.
+# Cluster-Informed Multi-Armed Bandits for Maximizing Click-Through Rate on Amazon PPC Advertisements
+Repository for COMP 3106 Final. 
 
-Timeline:
+**Nicholas Tarsia-Plouffe** | Student #: 101338195
 
-## Weekly Milestone Schedule
+## Project Specs
+
+**Environment:** Python 3.10
+
+| Package | Version |
+|---------|---------|
+| numpy | 1.25.2 |
+| scipy | 1.11.3 |
+| cvxopt | 1.3.2 |
+| matplotlib | 3.7.2 |
+| pandas | 2.1.0 |
+
+Install the dependencies with:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Weekly Timeline & Milestones
 
 | Week | Starting | Milestone |
 |------|----------|-----------|

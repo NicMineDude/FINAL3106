@@ -1,2 +1,6 @@
 /venv/
 /data/
+/figures/
+/__pycache__/
+notes.txt
+TODO.txt

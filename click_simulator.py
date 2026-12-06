@@ -6,7 +6,7 @@ class ClickSim:
         # true CTR per keyword, from the CSV
         self.ctrs = ctrs
         self.rng = rng
-        self.best = max(ctrs)
+        self.best = max(ctrs.values())
 
     def pull(self, k):
         click = self.rng.random() < self.ctrs[k]

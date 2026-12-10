@@ -1,0 +1,38 @@
+{
+  "T": 50000,
+  "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "methods": [
+    "ts",
+    "global_ts",
+    "cluster_ts",
+    "random_ts",
+    "egreedy",
+    "ucb"
+  ],
+  "K": 30,
+  "min_impressions": 1000,
+  "max_ctr": 0.1,
+  "n_arms": 643,
+  "add_keywords": true,
+  "holdout_frac": 0.15,
+  "add_at": 25000,
+  "holdout_seed": 0,
+  "random_cluster_seed": 0,
+  "M": 500,
+  "S": 300,
+  "S0": 100,
+  "G0": 0.003,
+  "epsilon": 0.05,
+  "ucb_c": 0.01
+}

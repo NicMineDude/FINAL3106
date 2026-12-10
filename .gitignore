@@ -1,6 +1,7 @@
 /venv/
-/data/
-/figures/
+/NotForRepo/
 /__pycache__/
 notes.txt
 TODO.txt
+run_log.txt
+results/**/*.npy
